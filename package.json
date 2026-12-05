@@ -39,7 +39,8 @@
     "README.md",
     "LICENSE",
     "locale",
-    "icon.svg"
+    "icon.svg",
+    "screenshots"
   ],
   "dsh": {
     "manifestVersion": 1,
