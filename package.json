@@ -40,7 +40,8 @@
     "LICENSE",
     "locale",
     "icon.svg",
-    "screenshots"
+    "screenshots",
+    "screenshots.json"
   ],
   "dsh": {
     "manifestVersion": 1,
