@@ -1,0 +1,55 @@
+{
+  "name": "dsh-web-panel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "把网页托管进 DSH：左侧工具栏多一个入口，点开就在主区域打开网页（默认 chat.deepseek.com）。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "web",
+    "webview",
+    "panel",
+    "browser"
+  ],
+  "author": "Fjdksl666",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fjdksl666/dsh-web-panel.git"
+  },
+  "homepage": "https://github.com/Fjdksl666/dsh-web-panel",
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/zh.json": "./locale/zh.json",
+    "./locale/en.json": "./locale/en.json",
+    "./icon.svg": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale",
+    "icon.svg"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg"
+}

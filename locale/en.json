@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web panel",
+    "description": "Adds a Web panel entry to the left toolbar: click it and a web page opens in the main area, chat.deepseek.com by default. Change the name and address in Settings → Web panel; changes apply immediately. DSH desktop only; the page's sign-in state lasts until this run ends, so restarting DSH means signing in again."
+  }
+}

@@ -1,0 +1,6 @@
+# Bundle 装配层：插入一条 loader 记录。
+# 宿主侧入口（index.js）只是占位，界面全部在 client.js，由 package.json 的
+# dsh.client 声明交给 Web 客户端加载。没有配置项：名称和网址存在客户端本地。
+- insert:
+    - id: dsh-web-panel
+      name: dsh-web-panel

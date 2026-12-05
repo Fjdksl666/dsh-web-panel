@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Web panel">
+  <rect x="5" y="7" width="26" height="22" rx="5" fill="none" stroke="#3F6AE0" stroke-width="2.4"/>
+  <path d="M5 13.4h26" stroke="#3F6AE0" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="18" cy="21.6" r="5.1" fill="none" stroke="#3F6AE0" stroke-width="1.9"/>
+  <path d="M13 21.6h10" stroke="#3F6AE0" stroke-width="1.7" stroke-linecap="round"/>
+  <ellipse cx="18" cy="21.6" rx="2.4" ry="5.1" fill="none" stroke="#3F6AE0" stroke-width="1.5"/>
+</svg>
